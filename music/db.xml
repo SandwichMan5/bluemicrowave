@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<Music>
+
+	<Album-01>
+		<Title>WFLYTD</Title>
+		<Artist>six impala</Artist>
+		<License>CC-BY-NC-ND 3.0</License>
+		<Thumbnail>/img/music/01.png</Thumbnail>
+        <Tracks>11</Tracks>
+		    <Tracklist>
+		        <Song>WFLYTD (GOODMORNING)</Song>
+		        <Song>Toy Car</Song>
+		        <Song>candy painted nails</Song>
+		        <Song>spare your enamel, she needs it more than you</Song>
+		        <Song>EPSILON LOVE</Song>
+		        <Song>LOVELOVELOVELOVELOVELOVE</Song>
+		        <Song>SWEETSWEETSWEETLIKEBUBBLEGUM</Song>
+		        <Song>tying bows to each of your teeth</Song>
+		        <Song>super pretty mess</Song>
+		        <Song>STARSHINE (GOODNIGHT)</Song>
+		        <Song>PLASTIC/TAPE 4</Song>
+		    </Tracklist>
+	</Album-01>
+
+	<Album-02>
+		<Title>WFLYTD</Title>
+		<Artist>six impala</Artist>
+		<License>CC-BY-NC-ND 3.0</License>
+		<Thumbnail>/img/music/02.png</Thumbnail>
+        <Tracks>11</Tracks>
+		    <Tracklist>
+		        <Song>WFLYTD (GOODMORNING)</Song>
+		        <Song>Toy Car</Song>
+		        <Song>candy painted nails</Song>
+		        <Song>spare your enamel, she needs it more than you</Song>
+		        <Song>EPSILON LOVE</Song>
+		        <Song>LOVELOVELOVELOVELOVELOVE</Song>
+		        <Song>SWEETSWEETSWEETLIKEBUBBLEGUM</Song>
+		        <Song>tying bows to each of your teeth</Song>
+		        <Song>super pretty mess</Song>
+		        <Song>STARSHINE (GOODNIGHT)</Song>
+		        <Song>PLASTIC/TAPE 4</Song>
+		    </Tracklist>
+	</Album-02>
+
+</Music>
