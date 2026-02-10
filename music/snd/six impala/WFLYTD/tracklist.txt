@@ -1,11 +1,11 @@
-01 - WFLYTD (GOODMORNING).wav
-02 - Toy Car.wav
-03 - candy painted nails.wav
-04 - spare your enamel, she needs it more than you.wav
-05 - EPSILON LOVE.wav
-06 - LOVELOVELOVELOVELOVELOVE.wav
-07 - SWEETSWEETSWEETLIKEBUBBLEGUM.wav
-08 - tying bows to each of your teeth.wav
-09 - super pretty mess.wav
-10 - STARSHINE (GOODNIGHT).wav
-11 - PLASTIC-TAPE 4.wav
+01 - WFLYTD (GOODMORNING).mp3
+02 - Toy Car.mp3
+03 - candy painted nails.mp3
+04 - spare your enamel, she needs it more than you.mp3
+05 - EPSILON LOVE.mp3
+06 - LOVELOVELOVELOVELOVELOVE.mp3
+07 - SWEETSWEETSWEETLIKEBUBBLEGUM.mp3
+08 - tying bows to each of your teeth.mp3
+09 - super pretty mess.mp3
+10 - STARSHINE (GOODNIGHT).mp3
+11 - PLASTIC-TAPE 4.mp3

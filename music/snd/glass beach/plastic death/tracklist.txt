@@ -1,13 +1,13 @@
-01 - coelacanth.flac
-02 - motions.flac
-03 - slip under the door.flac
-04 - guitar song.flac
-05 - rare animal.flac
-06 - cul-de-sac.flac
-07 - whalefall.flac
-08 - puppy.flac
-09 - the killer.flac
-10 - the CIA.flac
-11 - 200.flac
-12 - commatose.flac
-13 - abyss angel.flac
+01 - coelacanth.mp3
+02 - motions.mp3
+03 - slip under the door.mp3
+04 - guitar song.mp3
+05 - rare animal.mp3
+06 - cul-de-sac.mp3
+07 - whalefall.mp3
+08 - puppy.mp3
+09 - the killer.mp3
+10 - the CIA.mp3
+11 - 200.mp3
+12 - commatose.mp3
+13 - abyss angel.mp3
