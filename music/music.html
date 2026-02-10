@@ -121,10 +121,20 @@ async function musicloader() {
   const tracks = tracklistText.split('\n').filter(line => line.trim() !== '');
   for (let i = 0; i < tracks.length; i++) {
     console.log(tracks[i]);
-    //Create the p element for each track
+
+    //Create the p element for each track and replace special characters. (I'm looking at you, '03 - (forever?????????).mp3')
+    if (tracks[i].includes('%3F')) {
+      finalname = tracks[i].replace(/%3F/g, '?');
+    } 
+    else {
+      finalname = tracks[i]
+      console.log("Implement some more special character support, you lazy bastard! -\n From: Sandwich \n To: Sandwich");
+    }
+
     const pElement = document.createElement('p');
-    pElement.textContent = tracks[i] + ':';
+    pElement.textContent = finalname + ':';
     content.appendChild(pElement);
+
     //Embed the audio for each track
     const audioElement = document.createElement('audio');
     audioElement.src = '/music/snd' + musicdir + tracks[i];
