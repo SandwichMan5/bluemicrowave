@@ -22,6 +22,10 @@ body {margin:0;}
         text-align: center;
       }
 
+      h4 {
+        text-align: center;
+      }
+
       p {
         text-align: center;
       }
@@ -108,9 +112,9 @@ async function musicloader() {
   content.appendChild(h2Element);
 
   //Set the license name
-  const h3Element = document.createElement('h3');
-  h3Element.textContent = license
-  content.appendChild(h3Element);
+  const h4Element = document.createElement('h4');
+  h4Element.textContent = license
+  content.appendChild(h4Element);
 
   //Add each sound file through a loop by reading tracklist.txt
   const tracklistdocument = '/music/snd' + musicdir + 'tracklist.txt'
