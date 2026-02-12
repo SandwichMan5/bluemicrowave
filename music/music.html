@@ -85,6 +85,7 @@ async function musicloader() {
   const URLParams = new URLSearchParams(window.location.search)
   const artist = URLParams.get('artist');
   const album = URLParams.get('album');
+
   const musicdir = '/' + artist + '/' + album + '/';
   const content = document.getElementById('content');
 
